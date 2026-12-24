@@ -1,0 +1,148 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+:root {
+    --pawcare-sage: #53684b;
+    --pawcare-sage-soft: #9eb58e;
+    --pawcare-rose: #c4a8a1;
+    --pawcare-slate: #8fa4b5;
+    --pawcare-ochre: #e5bd8e;
+    --pawcare-cream: #f5efe4;
+    --pawcare-cream-card: #f5f0e4;
+    --pawcare-surface: #fffdf8;
+    --pawcare-ink: #252622;
+    --pawcare-font-heading: 'Quicksand', ui-rounded, 'Nunito', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Heading & brand typography (Quicksand 700) */
+.pawcare-brand-title,
+.pawcare-heading,
+.fi-header-heading,
+.fi-simple-header-heading,
+.fi-section-header-heading,
+.fi-ta-header-heading,
+.fi-modal-heading {
+    font-family: var(--pawcare-font-heading);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+/* Light mode: warm cream wabi-sabi counterpart */
+.fi-body,
+.fi-simple-layout {
+    background-color: var(--pawcare-cream);
+}
+
+.fi-topbar {
+    background-color: rgba(251, 247, 239, 0.96);
+    border-bottom: 1px solid rgba(68, 66, 58, 0.1);
+}
+
+.fi-sidebar {
+    background-color: #fbf7ef;
+    border-inline-end: 1px solid rgba(68, 66, 58, 0.1);
+}
+
+.fi-sidebar-header {
+    border-bottom: 1px solid rgba(83, 104, 75, 0.14);
+}
+
+.fi-sidebar-group-label {
+    color: #53684b;
+    font-family: var(--pawcare-font-heading);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.fi-sidebar-item-active > .fi-sidebar-item-btn {
+    background-color: rgba(83, 104, 75, 0.14);
+}
+
+.fi-section,
+.fi-ta-ctn,
+.fi-wi-stats-overview-stat,
+.fi-simple-main {
+    background-color: var(--pawcare-surface);
+    border-radius: 1rem;
+    box-shadow: 0 1px 2px rgba(40, 44, 38, 0.04);
+}
+
+.fi-simple-main {
+    border: 1px solid rgba(68, 66, 58, 0.12);
+}
+
+.fi-header-heading,
+.fi-simple-header-heading {
+    color: var(--pawcare-ink);
+}
+
+/* Dark mode: warm charcoal surfaces and muted botanical sage accents */
+.dark .fi-body,
+.dark .fi-simple-layout {
+    background-color: #1c1d1b;
+}
+
+.dark .fi-topbar {
+    background-color: rgba(28, 29, 27, 0.96);
+    border-bottom-color: rgba(255, 248, 236, 0.08);
+}
+
+.dark .fi-sidebar {
+    background-color: #222421;
+    border-inline-end-color: rgba(255, 248, 236, 0.08);
+}
+
+.dark .fi-sidebar-header {
+    border-bottom-color: rgba(255, 248, 236, 0.07);
+}
+
+.dark .fi-sidebar-group-label {
+    color: #c8c4b9;
+}
+
+.dark .fi-sidebar-item-active > .fi-sidebar-item-btn {
+    background-color: #363d34;
+}
+
+.dark .fi-sidebar-item-active > .fi-sidebar-item-btn .fi-sidebar-item-label {
+    color: #f5f1e8;
+}
+
+.dark .fi-sidebar-item-active > .fi-sidebar-item-btn .fi-sidebar-item-icon {
+    color: #c6d6be;
+}
+
+.dark .fi-section,
+.dark .fi-ta-ctn,
+.dark .fi-wi-stats-overview-stat,
+.dark .fi-simple-main {
+    background-color: #282a26;
+    border-color: rgba(255, 248, 236, 0.09);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.24);
+}
+
+.dark .fi-header-heading,
+.dark .fi-simple-header-heading {
+    color: #f4efe6;
+}
+
+.dark .fi-header-subheading,
+.dark .fi-section-header-description,
+.dark .fi-ta-header-description,
+.dark .fi-wi-stats-overview-stat-description,
+.dark .fi-fo-field-wrp-helper-text,
+.dark .fi-ta-empty-state-description {
+    color: #c6c1b7;
+}
+
+.dark .fi-input::placeholder,
+.dark .fi-textarea::placeholder,
+.dark input::placeholder,
+.dark textarea::placeholder,
+.dark .fi-ta-placeholder,
+.dark .fi-in-placeholder {
+    color: #b7b2a8;
+    opacity: 1;
+}
